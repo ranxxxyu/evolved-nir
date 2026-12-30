@@ -1,0 +1,59 @@
+/* One-shot square video stage, 1080x1080 */
+.vs-viewport {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.vs-stage {
+  flex-shrink: 0;
+  width: 1080px;
+  height: 1080px;
+  background: #ffffff;
+  transform-origin: center center;
+}
+
+.vs-svg {
+  display: block;
+  font-family: 'IBM Plex Mono', Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.vs-meta {
+  font-size: 25px;
+  fill: #111111;
+}
+
+.vs-action {
+  font-size: 29px;
+  font-weight: 700;
+  fill: #111111;
+}
+
+.vs-readout {
+  font-size: 76px;
+  font-weight: 700;
+}
+
+.vs-label {
+  font-size: 23px;
+}
+
+.vs-tick {
+  font-size: 20px;
+  fill: #111111;
+}
+
+.vs-delta {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.vs-foot {
+  font-size: 17px;
+  fill: #111111;
+}

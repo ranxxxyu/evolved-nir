@@ -1,0 +1,297 @@
+/* Pure-white 1:1 (1200x1200) scientific publication posters.
+   Zero cards, zero shadows, zero rounded containers, zero gradients. */
+
+.ps-viewport {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.ps-canvas {
+  width: 1200px;
+  height: 1200px;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #111111;
+  padding: 64px 76px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  line-height: normal;
+  font-family: 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  transform-origin: center center;
+  flex-shrink: 0;
+}
+
+.ps-lang-zh {
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+.ps-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.ps-head-text {
+  min-width: 0;
+}
+
+.ps-title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: #111111;
+}
+
+.ps-lang-zh .ps-title {
+  font-size: 35px;
+  letter-spacing: -0.01em;
+}
+
+.ps-subtitle {
+  margin: 10px 0 0;
+  font-size: 17px;
+  font-weight: 400;
+  color: #6b7280;
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+}
+
+.ps-lang-zh .ps-subtitle {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  font-size: 16.5px;
+}
+
+/* Minimal borderless 3-dot legend */
+.ps-legend {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  padding-top: 4px;
+  flex-shrink: 0;
+}
+
+.ps-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+.ps-lang-zh .ps-leg-item {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', 'PingFang SC', sans-serif;
+}
+
+.ps-leg-ours {
+  color: #c1121f;
+  font-weight: 700;
+}
+
+/* ---------------- COMPARE DOT PLOT ---------------- */
+.ps-compare-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0 4px;
+}
+
+.ps-plot-svg {
+  display: block;
+  width: 1048px;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ps-svg-tick {
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  fill: #6b7280;
+}
+
+.ps-svg-tick-ref {
+  fill: #c1121f;
+  font-weight: 700;
+}
+
+.ps-svg-ref-label {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  fill: #c1121f;
+}
+
+.ps-svg-group {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  fill: #6b7280;
+}
+
+.ps-svg-row-name {
+  font-size: 20px;
+  font-weight: 600;
+  fill: #111111;
+}
+
+.ps-svg-row-sub {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-size: 13.5px;
+  fill: #6b7280;
+}
+
+.ps-svg-val {
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.ps-svg-axis-title {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+  fill: #4b5563;
+}
+
+/* ---------------- CODE & SPECTRUM VARIANT ---------------- */
+.ps-head-code {
+  align-items: flex-start;
+}
+
+.ps-readouts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  flex-shrink: 0;
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.ps-readout-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 17px;
+  color: #111111;
+}
+
+.ps-readout-label {
+  font-weight: 400;
+}
+
+.ps-readout-val {
+  font-weight: 700;
+  min-width: 64px;
+  text-align: right;
+}
+
+.ps-readout-accent {
+  color: #c1121f;
+}
+
+.ps-readout-muted {
+  color: #9ca3af;
+}
+
+.ps-code-chart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0 4px;
+}
+
+.ps-svg-band-label {
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 13.5px;
+  font-weight: 600;
+  fill: #c1121f;
+}
+
+.ps-svg-inline-key {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 12.5px;
+  fill: #6b7280;
+}
+
+.ps-code-block {
+  border-left: 2px solid #111111;
+  background: #fafafa;
+  padding: 16px 22px 18px;
+}
+
+.ps-code-caption {
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.ps-code-pre {
+  margin: 0;
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: #111111;
+  white-space: pre;
+  overflow: hidden;
+}
+
+.ps-code-line {
+  display: block;
+}
+
+.ps-code-src {
+  color: #111111;
+}
+
+.ps-code-cmt {
+  color: #9ca3af;
+}
+
+.ps-loading,
+.ps-error {
+  font-family: 'IBM Plex Mono', 'Consolas', monospace;
+  font-size: 16px;
+  color: #6b7280;
+  padding: 120px 0;
+  text-align: center;
+}
+
+.ps-error {
+  color: #c1121f;
+}
+
+/* ---------------- FOOTER ---------------- */
+.ps-foot {
+  border-top: 1px solid #d1d5db;
+  padding-top: 16px;
+  font-family: 'IBM Plex Mono', 'Consolas', 'Microsoft YaHei', monospace;
+  font-variant-numeric: tabular-nums;
+  font-size: 14.5px;
+  color: #4b5563;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
